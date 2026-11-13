@@ -9,7 +9,7 @@ Small, tested Python labs that show how to build reliable code around LLM APIs: 
 | Lab | Question it answers | Done when | Status |
 |---|---|---|---|
 | 00 embeddings | Where does keyword search fail, and where does cosine similarity fail too? | Runs from this README in a fresh environment; 3 written observations | planned |
-| 01 llm_client | Does a typed client survive timeouts, 429s and bad JSON? | Tests for timeout, 429, invalid JSON, missing field and wrong type; retries only on retryable errors; key only from the environment | in progress: client + offline tests written (13 Nov 2026); live API test not run yet |
+| 01 llm_client | Does a typed client survive timeouts, 429s and bad JSON? | Tests for timeout, 429, invalid JSON, missing field and wrong type; retries only on retryable errors; key only from the environment | in progress: client + offline tests written (13 Nov 2026); live API test passed once, 13 Nov 2026 (claude-haiku-5-5, real call) |
 | 02 tool_calling | Are tool arguments validated before anything runs? | Invalid or malicious arguments are rejected before execution; 5+ tests | planned |
 | 03 agentic_patterns | When does an agent beat a plain workflow, and when not? | Four patterns, each with tests and a "when NOT to use" note | planned |
 | 04 langgraph_approval | Can a rejected approval provably stop the external call? | A test shows the call never runs after a rejection | planned |
