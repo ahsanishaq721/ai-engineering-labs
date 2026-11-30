@@ -2,7 +2,7 @@
 
 [![ci](https://github.com/ahsanishaq721/ai-engineering-labs/actions/workflows/ci.yml/badge.svg)](https://github.com/ahsanishaq721/ai-engineering-labs/actions/workflows/ci.yml)
 
-Small, tested Python labs about the code around an LLM API: retries and validation first, then tool calling and agents. They're for anyone wiring a model into a real app. Each lab answers one question and has tests that prove the answer. Right now CI runs 15 offline tests.
+Small, tested Python labs about the code around an LLM API: retries and validation first, then tool calling and agents. They're for anyone wiring a model into a real app. Each lab answers one question and has tests that prove the answer. Right now CI runs 15 offline tests: 13 for lab 01 and 2 that check the test setup itself.
 
 **Status (30 Nov 2026):** lab 01 is done. The other labs are not started. A lab counts as done only when its "done when" line below is true and its tests pass in CI.
 
