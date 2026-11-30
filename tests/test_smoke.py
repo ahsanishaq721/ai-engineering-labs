@@ -17,4 +17,4 @@ def test_default_tests_cannot_reach_the_network() -> None:
 
 @pytest.mark.live
 def test_live_marker_is_skipped_by_default() -> None:
-    pytest.skip("No live lab exists yet; this placeholder only proves the marker is wired.")
+    pytest.skip("Placeholder: it only proves the live marker is wired.")

@@ -1,6 +1,8 @@
 # ai-engineering-labs
 
-Small, tested Python labs that show how to build reliable code around LLM APIs: retries, validation, tool calling, agents. Each lab answers one question and has tests that prove the answer.
+[![ci](https://github.com/ahsanishaq721/ai-engineering-labs/actions/workflows/ci.yml/badge.svg)](https://github.com/ahsanishaq721/ai-engineering-labs/actions/workflows/ci.yml)
+
+Small, tested Python labs about the code around an LLM API: retries and validation first, then tool calling and agents. They're for anyone wiring a model into a real app. Each lab answers one question and has tests that prove the answer. Right now CI runs 15 offline tests.
 
 **Status (30 Nov 2026):** lab 01 is done. The other labs are not started. A lab counts as done only when its "done when" line below is true and its tests pass in CI.
 
@@ -38,6 +40,12 @@ uv run python examples/try_retry.py   # two failures, then success
 In `try_lab01.py`, an answer that is not JSON and an answer with the wrong shape both end in `LLMOutputError`, with different messages. In `try_retry.py`, set `FAIL_TIMES = 3` to watch the client give up, or set `ERROR = TransportError` to see a failure that is not retried.
 
 The client is synchronous. Its retry loop is only meant for calls with no side effects, so don't wrap it around anything that sends or charges.
+
+## What has not been run or built
+
+- The live API test ran once, on 13 Nov 2026, and not since. CI never runs it.
+- The client hasn't been used in a production app.
+- There's no async version, and the backoff doesn't read the `retry-after` header on a 429.
 
 ## Rules this repo follows
 
